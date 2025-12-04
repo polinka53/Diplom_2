@@ -1,0 +1,4 @@
+DEFAULT_PASSWORD = "password123"
+DEFAULT_USER_NAME_PREFIX = "TestUser"
+TEST_EMAIL_PREFIX = "test_"
+TEST_EMAIL_DOMAIN = "@example.com"
